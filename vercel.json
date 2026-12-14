@@ -1,0 +1,13 @@
+
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "buildCommand": "npm run vercel-build",
+  "functions": {
+    "api/index.js": {
+      "includeFiles": "public/**"
+    },
+    "api/[...path].js": {
+      "includeFiles": "public/**"
+    }
+  }
+}
