@@ -104,15 +104,16 @@ async function loadAppData() {
     api("/api/dashboard"),
     api("/api/users")
   ]);
-  state.projects = Array.isArray(projectsData.projects) ? projectsData.projects : [];
+  const projects = Array.isArray(projectsData?.projects) ? projectsData.projects : [];
+  state.projects = projects;
   state.dashboard = dashboardData && typeof dashboardData === "object" ? dashboardData : {};
-  state.users = Array.isArray(usersData.users) ? usersData.users : [];
-  if (!state.projects.some((project) => project.id === state.selectedProjectId)) {
-    state.selectedProjectId = state.projects[0]?.id || null;
+  state.users = Array.isArray(usersData?.users) ? usersData.users : [];
+  if (!projects.some((project) => project.id === state.selectedProjectId)) {
+    state.selectedProjectId = projects[0]?.id || null;
   }
   if (state.selectedProjectId) {
     const tasksData = await api(`/api/projects/${state.selectedProjectId}/tasks`);
-    state.tasks = Array.isArray(tasksData.tasks) ? tasksData.tasks : [];
+    state.tasks = Array.isArray(tasksData?.tasks) ? tasksData.tasks : [];
   } else {
     state.tasks = [];
   }
