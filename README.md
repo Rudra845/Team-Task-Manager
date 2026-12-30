@@ -2,9 +2,6 @@
 
 A full-stack team task management application built with Node.js and a browser frontend.
 
-GitHub: [@hithuv](https://github.com/hithuv)  
-Repository: [hithuv/Team-Task-Manager](https://github.com/hithuv/Team-Task-Manager)
-
 ## Features
 
 - Signup/login with PBKDF2 password hashing
