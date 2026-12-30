@@ -1,0 +1,12 @@
+{
+  "users": [],
+  "projects": [],
+  "memberships": [],
+  "tasks": [],
+  "sessions": [],
+  "counters": {
+    "user": 1,
+    "project": 1,
+    "task": 1
+  }
+}

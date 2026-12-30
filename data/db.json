@@ -1,0 +1,90 @@
+﻿{
+    "users":  [
+                  {
+                      "id":  "1",
+                      "name":  "RUDRA SRIVASTAVA",
+                      "email":  "rudraprakash845@gmail.com",
+                      "passwordHash":  "61349de7911531f19fcf38af6550031d:4c65865c37d6624c36c855d2ebbf736f65714822818d74eb148c558f13553849c879dc2efdd0c874c79f4919409e6ebdebc0200e931fc3bbf1d7ccdf084fc16d",
+                      "createdAt":  "2026-06-20T09:43:12.696Z"
+                  },
+                  {
+                      "id":  "2",
+                      "name":  "Rishu",
+                      "email":  "rishu6@gmail.com",
+                      "passwordHash":  "a7ed0bf6acff16954f9ca89f7464707b:843eb4995dd67c1e59d3ee01f08a597a14fa383da628ca4b859b28efb354e9b4c2c58c27d6456bff390795b0ee59ed53f2d30a12ad5aaeb61612cd73c4f225bd",
+                      "createdAt":  "2026-12-14T06:55:09.953Z"
+                  }
+              ],
+    "projects":  [
+                     {
+                         "id":  "1",
+                         "name":  "new",
+                         "description":  "",
+                         "createdBy":  "1",
+                         "createdAt":  "2026-06-20T09:43:31.252Z"
+                     },
+                     {
+                         "id":  "2",
+                         "name":  "image resize",
+                         "description":  "",
+                         "createdBy":  "2",
+                         "createdAt":  "2026-12-14T06:55:45.998Z"
+                     }
+                 ],
+    "memberships":  [
+                        {
+                            "projectId":  "1",
+                            "userId":  "1",
+                            "role":  "Admin",
+                            "joinedAt":  "2026-06-20T09:43:31.252Z"
+                        },
+                        {
+                            "projectId":  "2",
+                            "userId":  "2",
+                            "role":  "Admin",
+                            "joinedAt":  "2026-12-14T06:55:45.998Z"
+                        },
+                        {
+                            "projectId":  "2",
+                            "userId":  "1",
+                            "role":  "Member",
+                            "joinedAt":  "2026-12-14T07:14:33.097Z"
+                        }
+                    ],
+    "tasks":  [
+                  {
+                      "id":  "2",
+                      "projectId":  "2",
+                      "title":  "power plant",
+                      "description":  "",
+                      "dueDate":  "",
+                      "priority":  "Low",
+                      "status":  "To Do",
+                      "assigneeId":  "",
+                      "createdBy":  "2",
+                      "createdAt":  "2026-12-14T07:15:02.864Z",
+                      "updatedAt":  "2026-12-14T07:15:02.864Z"
+                  },
+                  {
+                      "id":  "3",
+                      "projectId":  "2",
+                      "title":  "Do AI test",
+                      "description":  "Check all test case",
+                      "dueDate":  "2026-12-15",
+                      "priority":  "Medium",
+                      "status":  "To Do",
+                      "assigneeId":  "1",
+                      "createdBy":  "2",
+                      "createdAt":  "2026-12-14T07:18:53.429Z",
+                      "updatedAt":  "2026-12-14T07:20:31.766Z"
+                  }
+              ],
+    "sessions":  [
+
+                 ],
+    "counters":  {
+                     "user":  3,
+                     "project":  3,
+                     "task":  4
+                 }
+}
