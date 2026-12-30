@@ -28,7 +28,7 @@ A full-stack team task management application built with Node.js and a browser f
 Clone and enter the repository:
 
 ```powershell
-git clone https://github.com/hithuv/Team-Task-Manager.git
+git clone https://github.com/rudra/Team-Task-Manager.git
 cd Team-Task-Manager
 ```
 
